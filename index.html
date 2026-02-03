@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Fatima ❤️</title>
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+font-family:Arial;
+text-align:center;
+}
+h1{color:white;}
+button{
+padding:15px 30px;
+font-size:18px;
+border:none;
+border-radius:12px;
+cursor:pointer;
+margin:10px;
+}
+.yes{background:#ff4d6d;color:white;}
+.no{background:white;color:#ff4d6d;}
+</style>
+</head>
+<body>
+
+<h1>Fatima ❤️<br>Will you be my Valentine?</h1>
+
+<button class="yes" onclick="yes()">YES 💖</button>
+<button class="no" onclick="no()">NO 🙃</button>
+
+<script>
+let scale=1;
+function no(){
+scale+=0.3;
+document.querySelector('.yes').style.transform=`scale(${scale})`;
+}
+function yes(){
+window.location.href="yes.html";
+}
+</script>
+
+</body>
+</html>
+
